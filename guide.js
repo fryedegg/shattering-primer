@@ -1,6 +1,6 @@
 const chapters=[
-['home','Welcome','The Shattering','078','Two adventures. One level 4 character. Find your place in Oratoria, then bring someone you care about to the table.'],
-['world','The galaxy','A galaxy torn open','049','What broke, who holds power, and how the rupture still shapes ordinary lives.'],
+['home','Welcome','The Shattering','078','Picture <em>Star Wars</em> with D&amp;D magic. Starships dock beneath floating cathedrals. A pilot and a forest druid might be looking for passage on the very same ship.'],
+['world','The galaxy','A galaxy torn open','049','Travel from the Inner Rim to the frontier. Learn what broke two years ago and who holds power today.'],
 ['roots','Origins','Find a home','138','Choose a place, a people, and someone who would notice if you never came back.'],
 ['classes','Classes & skills','Find your role','137','Compare play styles and learn what a pilot, hacker, navigator, or bio-hacker can do.'],
 ['character','My character','Meet your character','072','Turn a few choices into a person. Save a short introduction and plan your six scores.'],

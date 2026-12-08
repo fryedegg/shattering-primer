@@ -24,3 +24,21 @@ dialog img{display:block;max-width:94vw;max-height:calc(94dvh - 72px);width:auto
 body:has(dialog[open]){overflow:hidden}
 @media(max-width:800px){.spread{grid-template-columns:1fr;gap:20px;padding:26px 0}.hero p{max-width:none}.smallHero .spread{padding:24px 0}.hero h1{font-size:clamp(38px,9vw,58px)}.read .grid{grid-template-columns:1fr}}
 @media(max-width:650px){.card img{aspect-ratio:auto}}
+.galleryControls{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:18px;background:#141f30;border:1px solid var(--line);border-radius:10px;margin:24px 0}
+.galleryControls label{margin:0}
+.switches{display:flex;gap:4px;margin:10px 0;flex-wrap:wrap}
+.switches button{flex:1 1 auto;padding:10px 8px;background:#0c1521;color:#dce6f3;border-color:#506079;font-size:14px}
+.switches button[aria-pressed=true]{background:var(--gold);color:#111827;border-color:var(--gold)}
+.lineage{padding:18px}.lineage .tag{letter-spacing:.09em;font-size:11px}
+.lineage .artView{margin:0 auto 10px}.lineage .photo{aspect-ratio:512/848;height:auto}
+.lineage .prompt{color:#f4d8a9;font-family:Georgia,serif;font-size:20px}
+.collection>p{max-width:830px}
+@media(min-width:971px) and (max-width:1080px){nav{gap:14px}.brand{letter-spacing:.09em}}
+@media(max-width:720px){.speciesGrid{grid-template-columns:1fr}}
+
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;align-items:center;background:#090f19;border-radius:8px}
+.triptych img,.card .triptych img{display:block;width:100%;height:auto;aspect-ratio:512/848;object-fit:contain}
+.card .triptych{aspect-ratio:3/2}
+dialog .switches{padding:0 10px}
+dialog:has(.switches) img{max-height:calc(94dvh - 140px);margin:auto}
+@media(max-width:650px){.card .triptych{aspect-ratio:auto}}

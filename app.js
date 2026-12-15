@@ -105,7 +105,7 @@ let mapAssets, atlas
 function loadScript(name){
  return new Promise((resolve,reject)=>{
   const script=document.createElement('script')
-  script.src=name+'.js?v=4'
+  script.src=name+'.js?v=5'
   script.onload=resolve
   script.onerror=reject
   document.head.append(script)
